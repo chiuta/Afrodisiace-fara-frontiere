@@ -1,5 +1,12 @@
 # Jurnal de modificări — Afrodisiace-fara-frontiere
 
+## 2.1.4 — 2026-11-29
+
+- Nou: antet „Ce este / Ce nu este / Ce spun dovezile” + nivel de dovezi 1 pentru ansamblu (relatări și observații izolate, ca în catalogul hubului), în 8 limbi, înaintea notelor existente. Doar structură și reformulare a afirmațiilor deja prezente în aplicație (nicio afirmație medicală nouă, nicio schimbare a nivelurilor de dovezi pe intrări).
+- Test nou `tests/antet.test.mjs` (8 limbi, fără rețea); `tests/surse.test.mjs` actualizat la versiunea 2.1.4.
+
+Nu implementat / de reținut: traducerile noi în fr/it/es/pt/de/hu sunt asistate de AI, neverificate nativ; conținutul medical/de siguranță rămâne de revizuit de specialist (decizie a autorului).
+
 ## 2.1.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii

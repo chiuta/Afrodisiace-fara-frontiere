@@ -56,7 +56,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben; nincs szük
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt.
+Apache-2.0 — lásd a LICENSE fájlt.
 
 ## Szerző
 
@@ -64,7 +64,7 @@ Alexio — Alexandru-Ionuț Chiuță, elérhetőség: alexio@trom.tf
 
 ## Összefoglaló
 
-Egyfájlos, offline, román nyelvű kompendium 22, hagyományosan a vággyal összekapcsolt ételről és gyógynövényről. Minden bejegyzés bizonyítékszint-jelvényt visel (hagyomány / előzetes / néhány kis tanulmány); egyiket sem mutatják be bizonyítottként. A keresés figyelmen kívül hagyja az ékezeteket, a véletlenszerű választó Fisher–Yates-keverést használ, és a lista felett orvosi felelősségkizáró sáv látható. Nincs tárolás, nincsenek hálózati hívások, nincsenek külső erőforrások. Kizárólag oktatási célú, nem orvosi tanács. Licenc: MIT (lásd a LICENSE fájlt).
+Egyfájlos, offline, román nyelvű kompendium 22, hagyományosan a vággyal összekapcsolt ételről és gyógynövényről. Minden bejegyzés bizonyítékszint-jelvényt visel (hagyomány / előzetes / néhány kis tanulmány); egyiket sem mutatják be bizonyítottként. A keresés figyelmen kívül hagyja az ékezeteket, a véletlenszerű választó Fisher–Yates-keverést használ, és a lista felett orvosi felelősségkizáró sáv látható. Nincs tárolás, nincsenek hálózati hívások, nincsenek külső erőforrások. Kizárólag oktatási célú, nem orvosi tanács. Licenc: Apache-2.0 (lásd a LICENSE fájlt).
 
 ## Előzmények / Changelog
 

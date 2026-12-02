@@ -56,7 +56,7 @@ Lade `index.html` herunter und öffne sie in einem Browser; es wird kein Interne
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE.
+Apache-2.0 — siehe Datei LICENSE.
 
 ## Autor
 
@@ -64,7 +64,7 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
 
-Ein rumänischsprachiges Kompendium in einer einzigen Datei, offline, über 22 Lebensmittel und Kräuter, die traditionell mit Begehren verbunden werden. Jeder Eintrag trägt ein Evidenz-Abzeichen (Tradition / vorläufig / einige kleine Studien); keiner wird als bewiesen dargestellt. Die Suche ignoriert Diakritika, die Zufallsauswahl nutzt eine Fisher-Yates-Mischung, und über der Liste wird ein medizinischer Haftungsausschluss angezeigt. Kein Speicher, keine Netzwerkaufrufe, keine externen Ressourcen. Nur zu Bildungszwecken, keine medizinische Beratung. Lizenz: MIT (siehe Datei LICENSE).
+Ein rumänischsprachiges Kompendium in einer einzigen Datei, offline, über 22 Lebensmittel und Kräuter, die traditionell mit Begehren verbunden werden. Jeder Eintrag trägt ein Evidenz-Abzeichen (Tradition / vorläufig / einige kleine Studien); keiner wird als bewiesen dargestellt. Die Suche ignoriert Diakritika, die Zufallsauswahl nutzt eine Fisher-Yates-Mischung, und über der Liste wird ein medizinischer Haftungsausschluss angezeigt. Kein Speicher, keine Netzwerkaufrufe, keine externen Ressourcen. Nur zu Bildungszwecken, keine medizinische Beratung. Lizenz: Apache-2.0 (siehe Datei LICENSE).
 
 ## Verlauf / Changelog
 

@@ -56,7 +56,7 @@ Descarga `index.html` y ábrelo en un navegador; no necesita internet.
 
 ## Licencia
 
-MIT — consulta el archivo LICENSE.
+Apache-2.0 — consulta el archivo LICENSE.
 
 ## Autor
 
@@ -64,7 +64,7 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumen
 
-Un compendio en rumano, en un solo archivo y sin conexión, de 22 alimentos y hierbas asociados tradicionalmente con el deseo. Cada entrada lleva una insignia de nivel de evidencia (tradición / preliminar / algunos estudios pequeños); ninguna se presenta como demostrada. La búsqueda ignora los diacríticos, el selector aleatorio usa un barajado de Fisher–Yates y se muestra un aviso médico encima de la lista. Sin almacenamiento, sin llamadas de red, sin recursos externos. Solo con fines educativos, no es consejo médico. Licencia: MIT (consulta el archivo LICENSE).
+Un compendio en rumano, en un solo archivo y sin conexión, de 22 alimentos y hierbas asociados tradicionalmente con el deseo. Cada entrada lleva una insignia de nivel de evidencia (tradición / preliminar / algunos estudios pequeños); ninguna se presenta como demostrada. La búsqueda ignora los diacríticos, el selector aleatorio usa un barajado de Fisher–Yates y se muestra un aviso médico encima de la lista. Sin almacenamiento, sin llamadas de red, sin recursos externos. Solo con fines educativos, no es consejo médico. Licencia: Apache-2.0 (consulta el archivo LICENSE).
 
 ## Historial / Changelog
 

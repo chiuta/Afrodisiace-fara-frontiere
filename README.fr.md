@@ -56,7 +56,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur ; aucune connexion In
 
 ## Licence
 
-MIT — voir le fichier LICENSE.
+Apache-2.0 — voir le fichier LICENSE.
 
 ## Auteur
 
@@ -64,7 +64,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 
 ## Résumé
 
-Un compendium en roumain, en un seul fichier et hors ligne, de 22 aliments et plantes traditionnellement associés au désir. Chaque entrée porte un badge de niveau de preuve (tradition / préliminaire / quelques petites études) ; aucune n'est présentée comme prouvée. La recherche ignore les diacritiques, le tirage aléatoire utilise un mélange de Fisher–Yates et une bannière d'avertissement médical s'affiche au-dessus de la liste. Aucun stockage, aucun appel réseau, aucune ressource externe. À visée éducative uniquement, pas un conseil médical. Licence : MIT (voir le fichier LICENSE).
+Un compendium en roumain, en un seul fichier et hors ligne, de 22 aliments et plantes traditionnellement associés au désir. Chaque entrée porte un badge de niveau de preuve (tradition / préliminaire / quelques petites études) ; aucune n'est présentée comme prouvée. La recherche ignore les diacritiques, le tirage aléatoire utilise un mélange de Fisher–Yates et une bannière d'avertissement médical s'affiche au-dessus de la liste. Aucun stockage, aucun appel réseau, aucune ressource externe. À visée éducative uniquement, pas un conseil médical. Licence : Apache-2.0 (voir le fichier LICENSE).
 
 ## Historique / Changelog
 

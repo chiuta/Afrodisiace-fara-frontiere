@@ -56,7 +56,7 @@ Scarica `index.html` e aprilo in un browser; non serve Internet.
 
 ## Licenza
 
-MIT — vedi il file LICENSE.
+Apache-2.0 — vedi il file LICENSE.
 
 ## Autore
 
@@ -64,7 +64,7 @@ Alexio — Alexandru-Ionuț Chiuță, contatto: alexio@trom.tf
 
 ## Riepilogo
 
-Un compendio in lingua romena, in un unico file e offline, di 22 alimenti ed erbe tradizionalmente associati al desiderio. Ogni voce porta un badge del livello di evidenza (tradizione / preliminare / alcuni piccoli studi); nessuna è presentata come dimostrata. La ricerca ignora i diacritici, l'estrazione casuale usa un rimescolamento di Fisher–Yates e sopra l'elenco compare un banner di avvertenza medica. Nessuna memorizzazione, nessuna chiamata di rete, nessuna risorsa esterna. Solo a scopo educativo, non un consiglio medico. Licenza: MIT (vedi il file LICENSE).
+Un compendio in lingua romena, in un unico file e offline, di 22 alimenti ed erbe tradizionalmente associati al desiderio. Ogni voce porta un badge del livello di evidenza (tradizione / preliminare / alcuni piccoli studi); nessuna è presentata come dimostrata. La ricerca ignora i diacritici, l'estrazione casuale usa un rimescolamento di Fisher–Yates e sopra l'elenco compare un banner di avvertenza medica. Nessuna memorizzazione, nessuna chiamata di rete, nessuna risorsa esterna. Solo a scopo educativo, non un consiglio medico. Licenza: Apache-2.0 (vedi il file LICENSE).
 
 ## Cronologia / Changelog
 

@@ -65,7 +65,7 @@ Un bloc vizibil nou, „Avertismente concrete de siguranță” (8 limbi), urmea
 
 ## Licență
 
-MIT — vezi fișierul LICENSE.
+Apache-2.0 — vezi fișierul LICENSE.
 
 ## Autor
 
@@ -73,7 +73,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Rezumat
 
-Un compendiu într-un singur fișier, offline, în limba română, cu 22 de alimente și plante asociate în mod tradițional cu dorința. Fiecare intrare are o insignă de dovezi (tradiție / preliminar / unele studii mici); niciuna nu este prezentată ca dovedită. Căutarea ignoră diacriticele, selectorul aleatoriu folosește amestecarea Fisher–Yates, iar deasupra listei apare un banner cu avertisment medical. Fără stocare, fără apeluri de rețea, fără resurse externe. Doar în scop educativ, nu constituie sfat medical. Licență: MIT (vezi fișierul LICENSE).
+Un compendiu într-un singur fișier, offline, în limba română, cu 22 de alimente și plante asociate în mod tradițional cu dorința. Fiecare intrare are o insignă de dovezi (tradiție / preliminar / unele studii mici); niciuna nu este prezentată ca dovedită. Căutarea ignoră diacriticele, selectorul aleatoriu folosește amestecarea Fisher–Yates, iar deasupra listei apare un banner cu avertisment medical. Fără stocare, fără apeluri de rețea, fără resurse externe. Doar în scop educativ, nu constituie sfat medical. Licență: Apache-2.0 (vezi fișierul LICENSE).
 
 ## Istoric / Changelog
 

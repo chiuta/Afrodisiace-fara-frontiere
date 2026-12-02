@@ -56,7 +56,7 @@ Descarregue `index.html` e abra-o num navegador; não precisa de internet.
 
 ## Licença
 
-MIT — consulte o ficheiro LICENSE.
+Apache-2.0 — consulte o ficheiro LICENSE.
 
 ## Autor
 
@@ -64,7 +64,7 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumo
 
-Um compêndio em romeno, num único ficheiro e offline, sobre 22 alimentos e ervas tradicionalmente associados ao desejo. Cada entrada tem um emblema de nível de evidência (tradição / preliminar / alguns pequenos estudos); nenhuma é apresentada como comprovada. A pesquisa ignora os diacríticos, o sorteio aleatório usa um baralhamento de Fisher–Yates e é exibido um aviso médico acima da lista. Sem armazenamento, sem chamadas de rede, sem recursos externos. Apenas educativo, não é aconselhamento médico. Licença: MIT (consulte o ficheiro LICENSE).
+Um compêndio em romeno, num único ficheiro e offline, sobre 22 alimentos e ervas tradicionalmente associados ao desejo. Cada entrada tem um emblema de nível de evidência (tradição / preliminar / alguns pequenos estudos); nenhuma é apresentada como comprovada. A pesquisa ignora os diacríticos, o sorteio aleatório usa um baralhamento de Fisher–Yates e é exibido um aviso médico acima da lista. Sem armazenamento, sem chamadas de rede, sem recursos externos. Apenas educativo, não é aconselhamento médico. Licença: Apache-2.0 (consulte o ficheiro LICENSE).
 
 ## Histórico / Changelog
 

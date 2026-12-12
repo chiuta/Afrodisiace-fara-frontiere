@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afrodisiace-fara-frontiere.chiuta.ro/sitemap.xml

@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "afrodisiace-fara-frontiere",
   "name": "Afrodisiace fără frontiere",
-  "version": "2.1.4",
-  "updated": "2026-11-30",
+  "version": "2.1.5",
+  "updated": "2026-12-13",
   "description": "Compendiu cultural și botanic despre alimente și plante asociate tradițional cu dorința, cu nivelul de dovezi marcat la fiecare intrare. Scop educațional, nu sfat medical. Un singur fișier HTML, offline.",
   "egress": [],
   "permissions": [
@@ -15,7 +15,7 @@
     "afrodisiace-fara-frontiere.lang"
   ],
   "sizeBytes": 731306,
-  "sha256": "759b1ebdeff93d13928f5ee0e5e5ee843d27c9f03c6fdaf5b91e6db7d2809d51",
+  "sha256": "687a2dde943e40ded8b6f63f677c668675f054b18541e579e23d8a24557649e1",
   "csp": {
     "present": true,
     "directives": {

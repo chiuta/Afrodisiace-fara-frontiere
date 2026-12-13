@@ -1,5 +1,10 @@
 # Jurnal de modificări — Afrodisiace-fara-frontiere
 
+## Neversionat — 2026-12-13 (remedieri P0)
+
+- Avertisment scurt vizibil sus (8 limbi), în plus față de cele de la final; 112 pentru simptome bruște.
+- Stridiile: eticheta de dovezi «Preliminar» corectată în «Tradiție», pentru că textul propriu spune că nu există dovezi că cresc dorința. Celelalte etichete: neverificate.
+
 ## 2.1.5 — 2026-12-13
 
 Audit adversarial din 13 decembrie 2026.

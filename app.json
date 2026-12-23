@@ -14,8 +14,8 @@
   "storageKeys": [
     "afrodisiace-fara-frontiere.lang"
   ],
-  "sizeBytes": 770261,
-  "sha256": "50d69cd5c4ef99bcaa09d6bf9fe617b84b648eb403514c023eb6ac2d64cf780f",
+  "sizeBytes": 775262,
+  "sha256": "f145df23e3f987df9f53216a91274186361b624530fb5cc09d9ba2da8ba15fcd",
   "csp": {
     "present": true,
     "directives": {

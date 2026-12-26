@@ -1,5 +1,9 @@
 # Jurnal de modificări — Afrodisiace-fara-frontiere
 
+## 2.2.0 — 2026-12-26
+
+- Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
+
 ## Neversionat — 2026-12-13 (remedieri P0)
 
 - Avertisment scurt vizibil sus (8 limbi), în plus față de cele de la final; 112 pentru simptome bruște.
